@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Movies & Filipiños best street-foods of all time </title>
+
+    <style>
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#888;
+  color:#fff;
+  text-align:center;
+  font-style:italic;
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:#555;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  padding:5px 12px;
+  border:1px solid #eee;
+  border-radius:5px;
+}
+
+nav a:hover {
+  background:#e50914;
+}
+
+/* CONTENT */
+.content {
+  max-width:900px;
+  margin:40px auto;
+}
+
+/* CARDS */
+.card {
+  display:inline-block;
+  width:180px;
+  margin:10px;
+  background:#444;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #eee;
+  cursor:pointer;
+  position:relative;
+}
+
+.card img {
+  width:100%;
+  border-radius:5px;
+}
+
+.card h3 {
+  color:white;
+  font-size:14px;
+  margin-top:8px;
+}
+
+/* CATEGORY LABEL */
+.category {
+  position:absolute;
+  top:8px;
+  right:8px;
+  background:#e50914;
+  padding:3px 8px;
+  font-size:11px;
+  border-radius:4px;
+}
+</style>
+  </head>
+
+<body>
+  <div class="top intro">
+    <h2 style="background-color:black; text-align:center; font-size: 33px;"> About this website</h2>
+    <pre><em>To explore all about filipino <br> made filmed and also "Best street foods of all time,<br> also for entetainment purposes</em></pre><hr>
+  </div>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="movies.html">Movies</a>
+  <a href="about.html">About</a>
+  <a href="details.html">Details</a>
+</nav>
+
+<h1>Movies recommended</h1>
+
+<div class="content">
+
+  <div class="card" onclick="goToPage('meet.html')">
+    <div class="category">Drama</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/f6/Meet_Greet_and_Bye_poster.jpg">
+    <h3>Meet, Greet, and Bye</h3>
+  </div>
+
+  <div class="card" onclick="goToPage('destined.html')">
+    <div class="category">Drama</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/ad/Destined_to_Be_Yours_title_card.jpg">
+    <h3>Destined to Be Yours</h3>
+  </div>
+
+  <div class="card" onclick="goToPage('unhappy.html')">
+    <div class="category">Drama</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/8d/Un-happy_for_you.jpeg">
+    <h3>Un/Happy For You</h3>
+  </div>
+
+  <div class="card" onclick="goToPage('golden.html')">
+    <div class="category">Drama</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Golden_Scenery_of_Tomorrow_official_poster.jpg">
+    <h3>Golden Scenery of Tomorrow</h3>
+  </div>
+
+  <div class="card" onclick="goToPage('breadwinner.html')">
+    <div class="category">Drama</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/And_the_breadwinner_is_Film.jpeg">
+    <h3>And the Breadwinner Is...</h3>
+  </div>
+
+</div>
+
+<h1>Best Street Food of All Times</h1>
+
+<div class="content">
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/05223jfPhilippine_cuisine_dishes_Bulacafvf_10.jpg/1280px-05223jfPhilippine_cuisine_dishes_Bulacafvf_10.jpg">
+    <h3>Kwek-Kwek</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://www.kawalingpinoy.com/wp-content/uploads/2016/09/homemade-fish-balls-with-spicy-fishball-sauce-1152x1536.jpg">
+    <h3>Fish Ball</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://maeservesyoufood.com/wp-content/uploads/2022/02/taho-filipino-sweet-tofu.jpeg">
+    <h3>Taho</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/1130Banana_cue_Street_vendors_02.jpg/1280px-1130Banana_cue_Street_vendors_02.jpg">
+    <h3>Banana Cue</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Isaw_%28street_food%29.jpg/1280px-Isaw_%28street_food%29.jpg">
+    <h3>Isaw</h3>
+  </div>
+</div>
+
+<script>
+function goToPage(page) {
+  window.location.href = page;
+}
+</script>
+
+</body>
+</html>

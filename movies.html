@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Movies Table</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#888;
+  color:#fff;
+  text-align:center;
+  font-style:italic;
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:#555;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  padding:5px 12px;
+  border:1px solid #eee;
+  border-radius:5px;
+}
+
+/* TABLE */
+table {
+  width:95%;
+  margin:30px auto;
+  border-collapse:collapse;
+  background:#444;
+}
+
+th, td {
+  border:2px solid #fff;
+  padding:15px;
+}
+
+/* LEFT SIDE */
+.movie-left img {
+  width:120px;
+  border-radius:8px;
+}
+
+.movie-title {
+  margin-top:10px;
+  font-size:16px;
+}
+
+/* CAST */
+.cast {
+  text-align:left;
+}
+
+/* CATEGORY */
+.category {
+  font-weight:bold;
+  color:#ffcc00;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="movies.html">Movies</a>
+  <a href="about.html">About</a>
+  <a href="details.html">Details</a>
+</nav>
+
+<h1>Movies List</h1>
+
+<table>
+
+<tr>
+  <th>Movie</th>
+  <th>Cast</th>
+  <th>Category</th>
+</tr>
+
+<!-- MOVIE 1 -->
+<tr>
+  <td class="movie-left">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/f6/Meet_Greet_and_Bye_poster.jpg">
+    <div class="movie-title">Meet, Greet, and Bye</div>
+  </td>
+  <td class="cast">Jushua Garcia, Bell Mariano, Maricel Sariano, Piolo Pascual, Juan Carlos</td>
+  <td class="category">Drama</td>
+</tr>
+
+<!-- MOVIE 2 -->
+<tr>
+  <td class="movie-left">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/ad/Destined_to_Be_Yours_title_card.jpg">
+    <div class="movie-title">Destined to Be Yours</div>
+  </td>
+  <td class="cast">Alden Rechard, Maine Mendosa</td>
+  <td class="category">Drama</td>
+</tr>
+
+<!-- MOVIE 3 -->
+<tr>
+  <td class="movie-left">
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/8d/Un-happy_for_you.jpeg">
+    <div class="movie-title">Un/Happy For You</div>
+  </td>
+  <td class="cast">Jushua Garcia, Julia Barreto</td>
+  <td class="category">Drama</td>
+</tr>
+
+<!-- MOVIE 4 -->
+<tr>
+  <td class="movie-left">
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Golden_Scenery_of_Tomorrow_official_poster.jpg">
+    <div class="movie-title">Golden Scenery of Tomorrow</div>
+  </td>
+  <td class="cast">Bea Binene, Wilbert Ross</td>
+  <td class="category">Drama</td>
+</tr>
+
+<!-- MOVIE 5 -->
+<tr>
+  <td class="movie-left">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/And_the_breadwinner_is_Film.jpeg">
+    <div class="movie-title">And the Breadwinner Is...</div>
+  </td>
+  <td class="cast">Anthony Jennings,Eugene Domingo,Malou de Guzman,Jhong Hilario,Gladys Reyes,Kokoy de Santos,Maris Racal,Vice Ganda</td>
+  <td class="category">Drama</td>
+</tr>
+
+</table>
+
+</body>
+</html>
